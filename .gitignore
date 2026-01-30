@@ -1,0 +1,6 @@
+.venv
+data.json
+finance_tracker.log
+poetry.lock
+requirements.txt
+.idea
